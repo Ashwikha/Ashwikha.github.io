@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0b12">
+<meta name="description" content="Ashwikha S — Computer Science Engineering student, competitive programmer and software developer.">
+<title>Ashwikha S | Developer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07131d;--panel:rgba(13,32,45,.78);--panel2:#102838;--text:#effaff;--muted:#a6c0ce;--line:rgba(164,225,245,.16);--purple:#8bdcff;--cyan:#b8f5ff;--pink:#d5f7ff;--mono:"DM Mono",monospace;--sans:"Manrope",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}.nav{position:fixed;z-index:20;top:0;left:0;right:0;background:rgba(5,18,28,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.navin{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.08em}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:25px;font-size:12px;color:var(--muted)}.navlinks a:hover,.textlink:hover{color:var(--cyan)}.menu{display:none;background:none;color:white;border:1px solid var(--line);padding:8px 11px;border-radius:9px}
+.hero{min-height:760px;display:grid;align-items:center;padding:145px 0 90px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:600px;height:600px;border-radius:50%;right:-120px;top:70px;background:radial-gradient(circle,rgba(68,190,230,.22),transparent 68%);pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:70px;align-items:center}.eyebrow,.kicker{font:12px var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--cyan)}h1{font-size:clamp(54px,8vw,100px);line-height:.98;letter-spacing:-.075em;margin:22px 0}h1 .outline{color:transparent;-webkit-text-stroke:1px rgba(244,242,251,.7)}.hero p{max-width:600px;color:var(--muted);font-size:16px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 19px;border-radius:9px;font-weight:700;font-size:13px;border:1px solid var(--line);transition:.2s}.btn.primary{background:var(--purple);color:#100d19;border-color:var(--cyan)}.btn:hover{transform:translateY(-3px);border-color:var(--cyan)}.hero-card{position:relative;background:linear-gradient(145deg,rgba(27,75,99,.72),rgba(8,25,38,.9) 70%);border:1px solid rgba(139,220,255,.34);border-radius:22px;padding:27px;box-shadow:0 30px 90px rgba(0,0,0,.25);transform:rotate(2deg)}.cardtop{display:flex;justify-content:space-between;color:var(--muted);font:11px var(--mono)}.orb{height:205px;margin:25px 0;display:grid;place-items:center;position:relative}.orb:before,.orb:after{content:"";position:absolute;border:1px solid rgba(139,220,255,.42);border-radius:50%;width:175px;height:175px;transform:rotateX(65deg) rotate(-25deg)}.orb:after{width:225px;height:225px;transform:rotateX(65deg) rotate(35deg);border-color:rgba(184,245,255,.4)}.orb strong{font-size:66px;letter-spacing:-.1em;color:var(--cyan);text-shadow:0 0 45px rgba(139,220,255,.42)}.cardbottom{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:17px;font:11px var(--mono);color:var(--muted)}.scrollhint{margin-top:55px;color:var(--muted);font:10px var(--mono);letter-spacing:.15em}
+section{padding:105px 0;border-top:1px solid var(--line)}.sectionhead{display:flex;justify-content:space-between;align-items:end;margin-bottom:42px}.sectionhead h2{font-size:clamp(34px,5vw,55px);letter-spacing:-.06em;line-height:1;margin:12px 0 0}.sectionhead p{max-width:360px;color:var(--muted);font-size:13px}.aboutgrid{display:grid;grid-template-columns:1fr 1fr;gap:65px}.aboutcopy{font-size:18px;color:#d6edf6}.aboutcopy strong{color:var(--text)}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{background:var(--panel);border:1px solid var(--line);padding:22px;border-radius:13px}.fact b{display:block;font-size:29px;letter-spacing:-.05em;color:var(--cyan)}.fact span{font-size:11px;color:var(--muted);font-family:var(--mono)}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill{padding:23px;background:var(--panel);border:1px solid var(--line);border-radius:13px}.skill h3{margin:0 0 13px;font-size:15px}.tags{display:flex;flex-wrap:wrap;gap:8px}.tag{font:11px var(--mono);padding:7px 10px;border-radius:6px;background:rgba(139,220,255,.1);color:#d7f5ff;border:1px solid rgba(139,220,255,.2)}
+.project{background:linear-gradient(130deg,#171525,#101018);border:1px solid rgba(139,220,255,.28);border-radius:18px;padding:32px;display:grid;grid-template-columns:1fr auto;gap:30px}.project h3{font-size:27px;letter-spacing:-.04em;margin:8px 0}.project p{color:var(--muted);max-width:760px}.projectnum{font:42px var(--mono);color:rgba(167,139,250,.45)}.project .tags{margin-top:20px}
+.achievements{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.achievement{padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;display:flex;gap:16px}.achievement .symbol{color:var(--cyan);font:20px var(--mono)}.achievement h3{font-size:14px;margin:0 0 4px}.achievement p{font-size:12px;color:var(--muted);margin:0}
+.profiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.profile{background:var(--panel);border:1px solid var(--line);padding:20px;border-radius:12px;transition:.2s}.profile:hover{transform:translateY(-4px);border-color:var(--cyan)}.profile .arrow{float:right;color:var(--cyan)}.profile h3{font-size:14px;margin:8px 0 2px}.profile small{font:10px var(--mono);color:var(--muted)}
+.timeline{border-left:1px solid rgba(167,139,250,.5);margin-left:7px;padding-left:28px}.event{position:relative;margin-bottom:28px}.event:before{content:"";position:absolute;left:-34px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--purple);box-shadow:0 0 0 5px rgba(167,139,250,.12)}.event h3{font-size:15px;margin:0}.event .date{font:10px var(--mono);color:var(--cyan)}.event p{font-size:13px;color:var(--muted);margin:5px 0}
+.contactbox{background:linear-gradient(130deg,rgba(139,220,255,.17),rgba(184,245,255,.08));border:1px solid rgba(139,220,255,.34);border-radius:20px;padding:45px;display:flex;justify-content:space-between;align-items:center;gap:25px}.contactbox h2{font-size:clamp(32px,5vw,55px);letter-spacing:-.06em;margin:8px 0}.contactbox p{color:var(--muted);margin:0}.contactlinks{display:flex;gap:10px;flex-wrap:wrap}.footer{padding:30px 0;color:var(--muted);font:10px var(--mono);display:flex;justify-content:space-between}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
+
+/* ICE FIELD: animated snow, aurora and glass details */
+body{background:radial-gradient(ellipse at 78% 8%,rgba(31,137,177,.17),transparent 34%),radial-gradient(ellipse at 8% 48%,rgba(57,125,165,.12),transparent 35%),var(--bg);}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.2;background-image:linear-gradient(rgba(174,231,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(174,231,255,.035) 1px,transparent 1px);background-size:58px 58px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
+.nav,main,footer{position:relative;z-index:1}
+.ice-progress{position:fixed;z-index:50;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#64c9f2,#d8fbff,#8bdcff);box-shadow:0 0 14px #8bdcff}
+.snow-layer{position:fixed;inset:0;pointer-events:none;z-index:2;overflow:hidden}
+.snowflake{position:absolute;top:-24px;color:#dff9ff;text-shadow:0 0 12px rgba(160,230,255,.9);opacity:.75;animation:snowfall linear infinite}
+@keyframes snowfall{to{transform:translate3d(var(--drift),110vh,0) rotate(360deg)}}
+.hero:before{animation:aurora 9s ease-in-out infinite alternate}
+@keyframes aurora{from{transform:translate3d(0,0,0) scale(.9);opacity:.65}to{transform:translate3d(-55px,35px,0) scale(1.15);opacity:1}}
+.hero-card{backdrop-filter:blur(14px);box-shadow:0 25px 90px rgba(0,0,0,.35),inset 0 1px rgba(220,248,255,.14);animation:icefloat 6s ease-in-out infinite}
+@keyframes icefloat{0%,100%{transform:translateY(0) rotate(2deg)}50%{transform:translateY(-13px) rotate(-1deg)}}
+.orb strong{font-size:60px;letter-spacing:-.09em;background:linear-gradient(145deg,#fff 10%,#9ce6ff 48%,#4ba7d1);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 24px rgba(139,220,255,.48))}
+.orb:before,.orb:after{animation:orbit 13s linear infinite}
+.orb:after{animation-direction:reverse;animation-duration:18s}
+@keyframes orbit{to{transform:rotateX(65deg) rotate(335deg)}}
+.skill,.fact,.achievement,.profile{backdrop-filter:blur(12px);box-shadow:inset 0 1px rgba(220,248,255,.035);transition:transform .28s,border-color .28s,box-shadow .28s}
+.skill:hover,.fact:hover,.achievement:hover{transform:translateY(-5px);border-color:rgba(184,245,255,.5);box-shadow:0 14px 35px rgba(34,148,190,.12)}
+.profile:hover{box-shadow:0 12px 30px rgba(34,148,190,.15)}
+.tag{background:rgba(93,190,225,.09);border-color:rgba(139,220,255,.18);color:#d7f5ff}
+.btn.primary{background:linear-gradient(135deg,#c8f5ff,#72c9ed);color:#062031;border-color:#b5efff;box-shadow:0 5px 22px rgba(104,203,240,.2)}
+.btn.primary:hover{box-shadow:0 8px 30px rgba(104,203,240,.36)}
+.project{background:linear-gradient(130deg,rgba(20,57,75,.8),rgba(8,24,36,.92));backdrop-filter:blur(12px)}
+.contactbox{background:linear-gradient(130deg,rgba(81,178,218,.16),rgba(184,245,255,.055));backdrop-filter:blur(12px)}
+.ice-cursor{position:fixed;width:240px;height:240px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,rgba(99,204,245,.075),transparent 68%);transform:translate(-50%,-50%)}
+.top-button{position:fixed;right:22px;bottom:22px;z-index:30;width:44px;height:44px;border:1px solid rgba(184,245,255,.3);border-radius:50%;background:rgba(8,31,45,.85);color:#dff9ff;font-size:19px;cursor:pointer;backdrop-filter:blur(12px);opacity:0;pointer-events:none;transform:translateY(10px);transition:.25s}
+.top-button.show{opacity:1;pointer-events:auto;transform:none}.top-button:hover{background:#16445b;box-shadow:0 0 22px rgba(139,220,255,.3)}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.snow-layer,.ice-cursor{display:none}}
+
+@media(max-width:800px){.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:#0b2231;padding:20px 24px;flex-direction:column;gap:16px;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.hero-grid,.aboutgrid{grid-template-columns:1fr}.hero{min-height:auto}.hero-card{max-width:430px;margin:10px auto 0;width:100%}.skills{grid-template-columns:1fr 1fr}.profiles{grid-template-columns:1fr 1fr}.sectionhead{display:block}.sectionhead p{margin-top:17px}.contactbox{display:block}.contactlinks{margin-top:25px}}
+@media(max-width:520px){.wrap{width:min(100% - 30px,1120px)}.hero{padding-top:125px}.skills,.achievements{grid-template-columns:1fr}.profiles{grid-template-columns:1fr 1fr}.project{padding:22px;grid-template-columns:1fr}.projectnum{display:none}.contactbox{padding:27px}.footer{display:block}.footer span{display:block;margin-top:8px}}
+
+.certificate-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.certificate-card{overflow:hidden;background:var(--panel);border:1px solid var(--line);border-radius:14px;transition:.2s}
+.certificate-card:hover{transform:translateY(-4px);border-color:var(--cyan)}
+.certificate-preview{display:block;width:100%;aspect-ratio:1.42;object-fit:contain;background:#f5f2eb;padding:10px}
+.certificate-info{padding:18px 20px}
+.certificate-info h3{font-size:15px;margin:0 0 5px}
+.certificate-info p{font-size:12px;color:var(--muted);margin:0 0 13px}
+.certificate-actions{display:flex;gap:10px;flex-wrap:wrap}
+.certificate-actions a{font:11px var(--mono);color:var(--cyan);border:1px solid var(--line);border-radius:7px;padding:7px 10px}
+.certificate-actions a:hover{border-color:var(--cyan)}
+@media(max-width:700px){.certificate-grid{grid-template-columns:1fr}}
+
+</style>
+<style id="visibility-fix">
+/* FIX: keep portfolio content visible when opened locally or when scripts are blocked */
+.reveal, .reveal.visible { opacity: 1 !important; transform: none !important; visibility: visible !important; }
+html, body { min-height: 100%; }
+body { color: var(--text, #effaff); background-color: #07131d; }
+</style>
+</head>
+<body>
+<div class="ice-progress" id="iceProgress"></div><div class="snow-layer" id="snowLayer" aria-hidden="true"></div><div class="ice-cursor" id="iceCursor" aria-hidden="true"></div><button class="top-button" id="topButton" aria-label="Back to top">↑</button>
+<header class="nav"><div class="wrap navin"><a class="brand" href="#home">A<span>SK</span></a><nav class="navlinks" id="navlinks"><a href="#about">ABOUT</a><a href="#skills">SKILLS</a><a href="#work">PROJECT</a><a href="#achievements">ACHIEVEMENTS</a><a href="#certificates">CERTIFICATES</a><a href="#profiles">PROFILES</a><a href="#contact">CONTACT</a></nav><button class="menu" id="menu" aria-label="Toggle navigation">MENU</button></div></header>
+<main>
+<section class="hero" id="home" style="border:0"><div class="wrap hero-grid"><div class="reveal"><div class="eyebrow">PORTFOLIO / 2026 — 2029</div><h1>ASHWIKHA<br><span class="outline">S.</span></h1><p>Computer Science Engineering student exploring the space between problem-solving, software development and intelligent technology. I enjoy turning ideas into useful, thoughtfully built experiences.</p><div class="actions"><a class="btn primary" href="#work">Explore my work ↗</a><a class="btn" href="resume.pdf" target="_blank" rel="noopener">View resume ↗</a></div><div class="scrollhint">SCROLL TO EXPLORE ↓</div></div><div class="hero-card reveal"><div class="cardtop"><span>CREATIVE MIND / LOGIC FIRST</span><span>01—04</span></div><div class="orb"><strong>ASK</strong></div><div class="cardbottom"><span>BUILD · LEARN · ITERATE</span><span>CHENNAI, IN</span></div></div></div></section>
+<section id="about"><div class="wrap"><div class="sectionhead reveal"><div><div class="kicker">01 / A LITTLE ABOUT ME</div><h2>Curious by nature.<br>Builder by choice.</h2></div><p>A snapshot of my academic journey and the way I approach technology.</p></div><div class="aboutgrid"><div class="aboutcopy reveal">I'm <strong>Ashwikha S</strong>, a second-year Computer Science Engineering student at <strong>St. Joseph’s College of Engineering</strong>. My foundation is in C++, data structures, algorithms and object-oriented programming. I’m interested in software development and practical technology solutions, especially where thoughtful engineering meets real-world needs.</div><div class="facts reveal"><div class="fact"><b>9.23</b><span>CGPA / 10</span></div><div class="fact"><b>2025–29</b><span>B.E. COMPUTER SCIENCE</span></div><div class="fact"><b>92%</b><span>CLASS XII</span></div><div class="fact"><b>974</b><span>ICPC ALGOQUEEN 2026 RANK</span></div></div></div></div></section>
+<section id="skills"><div class="wrap"><div class="sectionhead reveal"><div><div class="kicker">02 / TOOLKIT</div><h2>What I work with.</h2></div><p>My current technical foundation and the tools I've used in projects and learning.</p></div><div class="skills">
+<div class="skill reveal"><h3>Programming</h3><div class="tags"><span class="tag">C++</span><span class="tag">C</span><span class="tag">Python</span></div></div>
+<div class="skill reveal"><h3>Core computer science</h3><div class="tags"><span class="tag">Data Structures</span><span class="tag">Algorithms</span><span class="tag">OOP</span><span class="tag">Problem Solving</span></div></div>
+<div class="skill reveal"><h3>Database</h3><div class="tags"><span class="tag">MySQL</span></div></div>
+</div></div></div></section>
+<section id="work"><div class="wrap"><div class="sectionhead reveal"><div><div class="kicker">03 / SELECTED WORK</div><h2>Built to make an impact.</h2></div><p>A project focused on helping students prepare for technical interviews and placements.</p></div><article class="project reveal"><div><div class="kicker">SOFTWARE PROJECT · EDUCATION</div><h3>AI-Driven Interview & Placement Readiness System</h3><p>A student-focused platform designed to help learners prepare for technical interviews and placement opportunities through structured practice, assessment and feedback.</p><div class="tags"><span class="tag">MySQL</span></div><div class="actions"><a class="btn" href="https://github.com/Ashwikha" target="_blank" rel="noopener">GitHub profile ↗</a></div></div><div class="projectnum">01</div></article></div></section>
+<section id="achievements"><div class="wrap"><div class="sectionhead reveal"><div><div class="kicker">04 / MILESTONES</div><h2>Progress worth sharing.</h2></div><p>Competitive programming, recognition, certifications and technical community involvement.</p></div><div class="achievements"><div class="achievement reveal"><div class="symbol">↗</div><div><h3>ICPC AlgoQueen 2026</h3><p>Secured Rank 974 among 7,000+ participants.</p></div></div><div class="achievement reveal"><div class="symbol">✳</div><div><h3>Adobe University Hackathon</h3><p>Shortlisted for Round 2.</p></div></div><div class="achievement reveal"><div class="symbol">⌘</div><div><h3>CodeChef</h3><p>DSA rating: 1256 · Overall rating: 873.</p></div></div><div class="achievement reveal"><div class="symbol">◎</div><div><h3>AWS Certified AI Practitioner</h3><p>Certification AIF-C01.</p></div></div><div class="achievement reveal"><div class="symbol">✦</div><div><h3>Python for Data Science — NPTEL</h3><p>77%.</p></div></div><div class="achievement reveal"><div class="symbol">◈</div><div><h3>Fundamentals of Computing — INI</h3><p>87%.</p></div></div></div></div></section>
+
+<section id="certificates"><div class="wrap">
+  <div class="sectionhead reveal"><div><div class="kicker">05 / VERIFIED LEARNING</div><h2>Certificates & credentials.</h2></div>
+  <p>A closer look at my certifications and competitive programming recognition. Open any certificate to view it in full size or open the PDF.</p></div>
+  <div class="certificate-grid">
+    <article class="certificate-card reveal">
+      <a href="assets/img_1.webp" target="_blank" rel="noopener" aria-label="View ICPC AlgoQueen certificate">
+        <img class="certificate-preview" src="assets/img_1.webp" alt="ICPC AlgoQueen 2026 certificate of appreciation, Rank 974 in college category">
+      </a>
+      <div class="certificate-info"><h3>ICPC AlgoQueen — The Girls' Programming Cup 2026</h3><p>Rank 974 · College category · Amrita Vishwa Vidyapeetham</p>
+      <div class="certificate-actions"><a href="assets/img_1.webp" target="_blank" rel="noopener">View certificate ↗</a></div></div>
+    </article>
+    <article class="certificate-card reveal">
+      <a href="assets/img_2.webp" target="_blank" rel="noopener" aria-label="View NPTEL Programming in Modern C++ certificate">
+        <img class="certificate-preview" src="assets/img_2.webp" alt="NPTEL Programming in Modern C++ certificate, score 58 percent">
+      </a>
+      <div class="certificate-info"><h3>Programming in Modern C++ — NPTEL</h3><p>58% · 12-week course · July–October 2026</p>
+      <div class="certificate-actions"><a href="assets/img_2.webp" target="_blank" rel="noopener">View certificate ↗</a></div></div>
+    </article>
+    <article class="certificate-card reveal">
+      <a href="assets/certificate_1.pdf" target="_blank" rel="noopener" aria-label="Open NPTEL Python for Data Science certificate PDF">
+        <img class="certificate-preview" src="assets/img_3.webp" alt="NPTEL Python for Data Science certificate, score 77 percent">
+      </a>
+      <div class="certificate-info"><h3>Python for Data Science — NPTEL</h3><p>77% · 4-week course · January–February 2026 · IIT Madras</p>
+      <div class="certificate-actions"><a href="assets/certificate_1.pdf" target="_blank" rel="noopener">Open PDF ↗</a><a href="assets/img_3.webp" target="_blank" rel="noopener">View preview ↗</a></div></div>
+    </article>
+    <article class="certificate-card reveal">
+      <a href="assets/certificate_2.pdf" target="_blank" rel="noopener" aria-label="Open NPTEL Database Management System certificate PDF">
+        <img class="certificate-preview" src="assets/img_4.webp" alt="NPTEL Database Management System certificate, score 71 percent">
+      </a>
+      <div class="certificate-info"><h3>Database Management System — NPTEL</h3><p>71% · 8-week course · July–September 2026 · IIT Kharagpur</p>
+      <div class="certificate-actions"><a href="assets/certificate_2.pdf" target="_blank" rel="noopener">Open PDF ↗</a><a href="assets/img_4.webp" target="_blank" rel="noopener">View preview ↗</a></div></div>
+    </article>
+    <article class="certificate-card reveal">
+      <a href="assets/img_5.webp" target="_blank" rel="noopener" aria-label="View AWS Certified AI Practitioner certificate">
+        <img class="certificate-preview" src="assets/img_5.webp" alt="AWS Certified AI Practitioner certificate for Ashwikha S">
+      </a>
+      <div class="certificate-info"><h3>AWS Certified AI Practitioner</h3><p>Certification AIF-C01 · Issued September 26, 2026 · Valid through September 26, 2029</p>
+      <div class="certificate-actions"><a href="assets/img_5.webp" target="_blank" rel="noopener">View certificate ↗</a></div></div>
+    </article>
+  </div>
+</div></section>
+
+<section id="journey"><div class="wrap"><div class="sectionhead reveal"><div><div class="kicker">06 / EXPERIENCE & COMMUNITY</div><h2>Learning beyond class.</h2></div></div><div class="timeline reveal"><div class="event"><div class="date">JUNE 2026 · 20 DAYS</div><h3>AI & Machine Learning Intern — NTech Computer Education</h3><p>Completed practical learning in Python, OOP, collections, file handling, NumPy, Pandas and Matplotlib through exercises and case studies.</p></div><div class="event"><div class="date">2026</div><h3>ICPC Amritapuri Regionals — Campus Ambassador</h3><p>Promoted ICPC opportunities and encouraged student participation in competitive programming.</p></div><div class="event"><div class="date">JANUARY 2026 — PRESENT</div><h3>HOPE — House of Programming Expertise</h3><p>Member of the student technical community.</p></div><div class="event"><div class="date">TECHNICAL CONTRIBUTION</div><h3>Elite Hope — DBMS Series</h3><p>Contributed technical learning material on ER modeling, relational algebra and functional dependencies.</p></div></div></div></section>
+<section id="profiles"><div class="wrap"><div class="sectionhead reveal"><div><div class="kicker">07 / FIND ME ONLINE</div><h2>Code. Connect. Collaborate.</h2></div><p>Explore my coding profiles, repositories and professional updates.</p></div><div class="profiles">
+<a class="profile reveal" href="https://leetcode.com/u/ASHWIKHA/" target="_blank" rel="noopener"><span class="arrow">↗</span><h3>LeetCode</h3><small>CODING PROFILE</small></a>
+<a class="profile reveal" href="https://atcoder.jp/users/Ashwikha" target="_blank" rel="noopener"><span class="arrow">↗</span><h3>AtCoder</h3><small>CODING PROFILE</small></a>
+<a class="profile reveal" href="https://codeforces.com/profile/Ashwikha" target="_blank" rel="noopener"><span class="arrow">↗</span><h3>Codeforces</h3><small>CODING PROFILE</small></a>
+<a class="profile reveal" href="http://www.skillrack.com/profile/538454/bfbd9f72f7808bdfeb75c9c24efd6e11e823d68e" target="_blank" rel="noopener"><span class="arrow">↗</span><h3>SkillRack</h3><small>CODING PROFILE</small></a>
+<a class="profile reveal" href="https://github.com/Ashwikha" target="_blank" rel="noopener"><span class="arrow">↗</span><h3>GitHub</h3><small>PROJECTS & CODE</small></a>
+<a class="profile reveal" href="https://codolio.com/profile/Ashwikha%20S" target="_blank" rel="noopener"><span class="arrow">↗</span><h3>Codolio</h3><small>CODING DASHBOARD</small></a>
+<a class="profile reveal" href="https://www.linkedin.com/in/ashwikha-suresh-kumar-639b3a368/" target="_blank" rel="noopener"><span class="arrow">↗</span><h3>LinkedIn</h3><small>LET'S CONNECT</small></a>
+</div></div></section>
+<section id="contact"><div class="wrap"><div class="contactbox reveal"><div><div class="kicker">08 / HAVE A GOOD IDEA?</div><h2>Let's build<br>something useful.</h2><p>Open to learning opportunities, collaborations and conversations about technology.</p><p style="margin-top:13px;color:var(--text)">ashwikhas@gmail.com · Chennai, Tamil Nadu</p></div><div class="contactlinks"><a class="btn primary" href="mailto:ashwikhas@gmail.com?subject=Portfolio%20Enquiry" aria-label="Send an email to Ashwikha">Email me ↗</a><button class="btn" type="button" id="copyEmail">Copy email</button><a class="btn" href="https://www.linkedin.com/in/ashwikha-suresh-kumar-639b3a368/" target="_blank" rel="noopener">LinkedIn ↗</a></div></div></div></section>
+</main>
+<footer class="wrap footer"><span>ASHWIKHA S · DESIGNED WITH INTENTION</span><span>BUILT TO LEARN. MADE TO GROW. ↑</span></footer>
+<script>
+const menu=document.getElementById('menu'),links=document.getElementById('navlinks');
+const copyEmail=document.getElementById('copyEmail');
+if(copyEmail){copyEmail.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('ashwikhas@gmail.com');copyEmail.textContent='Email copied ✓';}catch(e){window.prompt('Copy this email address:', 'ashwikhas@gmail.com');}})}
+menu.addEventListener('click',()=>links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+// Light snowfall: subtle, decorative and generated locally (no external library).
+const snow=document.getElementById('snowLayer');
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  for(let i=0;i<34;i++){const flake=document.createElement('span');flake.className='snowflake';flake.textContent=i%5===0?'✧':'·';flake.style.left=(Math.random()*100)+'%';flake.style.fontSize=(8+Math.random()*13)+'px';flake.style.animationDuration=(12+Math.random()*19)+'s';flake.style.animationDelay=(-Math.random()*24)+'s';flake.style.setProperty('--drift',(Math.random()*100-50)+'px');snow.appendChild(flake)}
+}
+const progress=document.getElementById('iceProgress'),topButton=document.getElementById('topButton');
+function updateScroll(){const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+'%';topButton.classList.toggle('show',scrollY>500)}
+addEventListener('scroll',updateScroll,{passive:true});updateScroll();
+topButton.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+const cursor=document.getElementById('iceCursor');
+if(matchMedia('(pointer:fine)').matches){addEventListener('pointermove',e=>{cursor.style.left=e.clientX+'px';cursor.style.top=e.clientY+'px'})}else{cursor.remove()}
+</script>
+</body></html>
